@@ -1,0 +1,146 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Introdução/Home" />
+
+# 🌸 Animax Design System
+
+> Um Design System temático inspirado no universo dos **animes**, criado para desenvolvedores que desejam construir **interfaces vibrantes, acessíveis e consistentes**.
+
+---
+
+## 🎨 Visão Geral
+
+O **Animax Design System** fornece uma coleção de **componentes standalone Angular**, **tokens de estilo** e **temas dinâmicos**, garantindo **consistência visual**, **acessibilidade** e **velocidade** no desenvolvimento de interfaces modernas.
+
+> ✨ Inspirado em animes. Desenvolvido para performance, acessibilidade e flexibilidade.
+
+---
+
+## 🚀 Objetivos
+
+- 🧩 Padronizar UI entre múltiplos MFEs  
+- ♿ Garantir acessibilidade e consistência  
+- 💡 Reutilizar componentes com documentação viva  
+- 🎨 Oferecer temas e tokens configuráveis  
+- ⚙️ Facilitar manutenção e evolução de produtos Angular  
+
+---
+
+## 📦 Instalação
+
+A biblioteca está publicada no npm e pronta para uso:
+
+```bash
+npm install animax-design-system@^1.1.1
+```
+
+Importe os componentes **standalone** diretamente no seu módulo ou componente:
+
+```ts
+import { AnimaxButtonComponent } from 'animax-design-system';
+```
+
+---
+
+## 💡 Uso Básico
+
+```html
+<animax-button variant="primary">Clique aqui</animax-button>
+```
+
+---
+
+##  🧰 Requisitos | Dependência | Versão mínima 
+
+1. **Angular** | 17.x+  
+2. **TypeScript** | 5.3+
+3. **Node.js** | 18+ |
+4. **Storybook (Docs)** | 7.6+ 
+
+---
+
+## 🎭 Temas e Tokens
+
+O sistema utiliza tokens CSS (`--ads-*`) para facilitar a customização de temas e estilos.  
+A troca de tema pode ser feita via `ThemeService` ou aplicando classes CSS (`.theme--dark`, `.theme--neon`, etc).
+
+Exemplo:
+
+```ts
+this.theme.setTheme('neon');
+```
+
+Tokens principais (`animax-tokens.css`):
+
+```css
+:root {
+  --ads-bg: #0b0f1a;
+  --ads-surface: #12172a;
+  --ads-text: #e6e8f2;
+  --ads-primary: #0a66c2;
+  --ads-success: #16a34a;
+  --ads-warning: #d97706;
+  --ads-danger: #dc2626;
+}
+```
+
+---
+
+## 🧩 Categorias de Componentes | Grupo | Componentes |
+
+1. **Styles** | Temas, Tipografia, Tokens |
+2. **Buttons** | `AnimaxButtonComponent`, `AnimaxIconButtonComponent` |
+3. **Layout** | `AnimaxBadgeComponent`, `AnimaxCardComponent` |
+4. **Forms** | `AnimaxInputComponent`, `AnimaxSelectComponent`, `AnimaxCheckboxComponent`, `AnimaxSwitchComponent`, `AnimaxRadioGroupComponent`, `AnimaxDatePickerComponent` |
+5. **Feedback** | `AnimaxAlertComponent`, `AnimaxLoaderComponent`, `AnimaxProgressBarComponent` |
+6. **Data** | `AnimaxTableComponent` |
+7. **Navigation** | `AnimaxTabsComponent` |
+8. **Overlay** | `AnimaxModalComponent`, `AnimaxTooltipComponent` |
+
+---
+
+## 📘 Documentação Local (Storybook)
+
+Rode o Storybook para visualizar todos os componentes e temas disponíveis:
+
+```bash
+npm run storybook
+```
+
+Ou gere a documentação estática:
+
+```bash
+npm run build-storybook
+```
+
+---
+
+## 🧾 Changelog — v1.1.2 (2025)
+
+### 🆕 Novidades
+- Suporte completo ao **Angular 17+** e **TypeScript 5.3+**
+- Novo **ThemeService** com alternância dinâmica (light, dark, neon)
+- Adição de **AnimaxAlertComponent**
+- `AnimaxSelectComponent` aprimorado com interface `UiOption`
+- Compatibilidade total com **ReactiveFormsModule** e **ngModel**
+- Tokens visuais refinados (`--ads-*`)
+- Documentação revisada e reestilizada no Storybook
+
+---
+
+## 🧱 Princípios do Design
+
+1. **Simplicidade** — props enxutas e semânticas  
+2. **Acessibilidade** — labels, aria-attrs e foco visível  
+3. **Composição** — use content projection para flexibilidade  
+4. **Consistência** — siga os tokens visuais e spacing padronizado  
+5. **Performance** — uso de ChangeDetection OnPush e Signals  
+
+---
+
+## 🏁 Créditos
+
+MIT © 2025 — **Animax Design System**  
+Desenvolvido com 💖 por **Wellington Felipe**
+
+> “O poder de um design épico nasce da harmonia entre código e imaginação.” 🌸

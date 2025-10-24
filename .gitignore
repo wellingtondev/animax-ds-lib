@@ -1,0 +1,68 @@
+# ============================================
+# 🧱 ANIMAX DESIGN SYSTEM — .gitignore
+# ============================================
+
+# Node e dependências
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Builds de distribuição
+dist/
+out-tsc/
+build/
+.tmp/
+
+# Angular cache e build intermediário
+.angular/
+.angular/cache/
+.angular/universal/
+.angular/config.json
+
+# IDEs e ambiente de desenvolvimento
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Arquivos do sistema e temporários
+Thumbs.db
+ehthumbs.db
+*.iml
+*.log
+*.lock
+
+# Storybook build
+storybook-static/
+coverage/
+*.tgz
+
+# Arquivos de pacote gerados localmente (tarballs)
+*.tgz
+
+# Arquivos de ambiente
+.env
+.env.local
+.env.development.local
+.env.production.local
+
+# Testes e relatórios
+coverage/
+test-results/
+jest-cache/
+*.lcov
+
+# Arquivos do MacOS
+**/.DS_Store
+**/__MACOSX
+
+# Gerados por VSCode ou WebStorm
+*.history
+*.code-workspace
+
+# Arquivos de cache do npm e Angular CLI
+.npm/
+.cache/
+logs/

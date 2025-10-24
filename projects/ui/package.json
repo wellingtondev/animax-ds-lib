@@ -1,0 +1,30 @@
+{
+  "name": "animax-design-system",
+  "version": "1.1.2",
+  "description": "Animax Design System",
+  "author": "Tomzera",
+  "license": "MIT",
+  "keywords": ["angular", "design system", "components", "animax"],
+  "exports": {
+    ".": {
+      "types": "./public-api.d.ts",
+      "esm2022": "./esm2022/animax-design-system.mjs",
+      "default": "./fesm2022/animax-design-system.mjs"
+    },
+    "./package.json": {
+      "default": "./package.json"
+    },
+    "./styles/*": {
+      "default": "./styles/*"
+    }
+  },
+  "sideEffects": [
+    "./styles/*.css"
+  ],
+  "peerDependencies": {
+    "@angular/core": ">-17 <21",
+    "@angular/common": ">-17 <21",
+    "@angular/forms": ">-17 <21",
+    "rxjs": ">=7.8 <9"
+  }
+}

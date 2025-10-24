@@ -1,0 +1,48 @@
+{
+  "name": "angular-lib-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Starter de workspace Angular só com uma biblioteca e docs.",
+  "scripts": {
+    "ng": "ng",
+    "build": "ng build ui",
+    "lint": "echo \"adicione eslint se desejar\" && exit 0",
+    "test": "echo \"adicione testes se desejar\" && exit 0",
+    "pack": "npm run build && cd dist/ui && npm pack",
+    "storybook": "ng run ui:storybook",
+    "build-storybook": "ng run ui:build-storybook"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^17.3.8",
+    "@angular/animations": "^17.3.12",
+    "@angular/cli": "^17.3.8",
+    "@angular/compiler": "^17.3.8",
+    "@angular/compiler-cli": "^17.3.8",
+    "@angular/platform-browser": "^17.3.12",
+    "@angular/platform-browser-dynamic": "^17.3.12",
+    "@angular/router": "^17.3.12",
+    "@compodoc/compodoc": "^1.1.23",
+    "@storybook/addon-a11y": "^7.6.17",
+    "@storybook/addon-essentials": "^7.6.17",
+    "@storybook/addon-interactions": "^7.6.17",
+    "@storybook/angular": "^7.6.17",
+    "css-loader": "^7.1.2",
+    "ng-packagr": "~17.3.0",
+    "sass": "^1.93.2",
+    "sass-loader": "^16.0.5",
+    "style-loader": "^4.0.0",
+    "tslib": "^2.6.2",
+    "typescript": "~5.3.3"
+  },
+  "dependencies": {
+    "-": "^0.0.1",
+    "@angular/common": "^17.3.8",
+    "@angular/core": "^17.3.8",
+    "@angular/forms": "^17.3.8",
+    "D": "^1.0.0",
+    "rxjs": "~7.8.1"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}

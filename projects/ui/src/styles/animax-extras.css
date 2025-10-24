@@ -1,0 +1,32 @@
+/* See previous cell for detailed comments */
+.animax-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;z-index:60}
+.animax-modal{background:var(--ads-surface);color:var(--ads-text);border-radius:var(--ads-radius);box-shadow:var(--ads-shadow);width:min(680px,92vw);overflow:hidden}
+.animax-modal .head{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid rgba(255,255,255,.08);font-weight:700}
+.animax-modal .body{padding:18px}.animax-modal .foot{padding:12px 18px;border-top:1px solid rgba(255,255,255,.08);text-align:right}
+.animax-loader{width:40px;height:40px;border-radius:9999px;border:3px solid rgba(255,255,255,.18);border-top-color:var(--ads-accent);animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.animax-progress{background:var(--ads-surface-2);border-radius:var(--ads-radius);height:10px;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
+.animax-progress>.bar{height:100%;background:linear-gradient(90deg,var(--ads-primary),var(--ads-accent));width:0%;transition:width .25s ease}
+.animax-tabs{display:flex;flex-direction:column;gap:12px}.animax-tabs .tablist{display:flex;gap:8px;flex-wrap:wrap}
+.animax-tabs .tab{border:1px solid rgba(255,255,255,.12);background:var(--ads-surface-2);color:var(--ads-text);padding:8px 12px;border-radius:999px;cursor:pointer;user-select:none}
+.animax-tabs .tab.active{background:var(--ads-primary);color:var(--ads-primary-contrast)}
+.animax-tooltip{position:relative;display:inline-block}
+.animax-tooltip .bubble{position:absolute;left:50%;transform:translateX(-50%);background:var(--ads-surface);color:var(--ads-text);border:1px solid rgba(255,255,255,.12);padding:8px 10px;border-radius:8px;box-shadow:var(--ads-shadow);white-space:nowrap;z-index:50;pointer-events:none}
+.animax-tooltip .bubble[data-pos=top]{bottom:calc(100% + 6px)}.animax-tooltip .bubble[data-pos=bottom]{top:calc(100% + 6px)}
+.animax-card{background:var(--ads-surface);color:var(--ads-text);border-radius:var(--ads-radius);box-shadow:var(--ads-shadow);overflow:hidden}
+.animax-card .card-head{padding:14px 16px;border-bottom:1px solid rgba(255,255,255,.08);font-weight:700}.animax-card .card-body{padding:16px}
+.animax-card .card-foot{padding:12px 16px;border-top:1px solid rgba(255,255,255,.08)}
+.animax-alert{padding:10px 12px;border-radius:10px;display:flex;align-items:center;gap:8px;font-weight:600}
+.animax-alert.info{background:rgba(120,226,255,.12);color:var(--ads-accent);border:1px solid rgba(120,226,255,.3)}
+.animax-alert.success{background:rgba(34,197,94,.12);color:#22c55e;border:1px solid rgba(34,197,94,.35)}
+.animax-alert.warning{background:rgba(245,158,11,.12);color:#f59e0b;border:1px solid rgba(245,158,11,.35)}
+.animax-alert.danger{background:rgba(239,68,68,.12);color:#ef4444;border:1px solid rgba(239,68,68,.35)}
+.animax-checkbox{display:flex;align-items:center;gap:10px;cursor:pointer;user-select:none}
+.animax-checkbox input{appearance:none;width:18px;height:18px;border-radius:6px;border:1px solid rgba(255,255,255,.18);background:var(--ads-surface-2);display:grid;place-items:center}
+.animax-checkbox input:checked{background:var(--ads-primary);border-color:var(--ads-primary)}
+.animax-checkbox input:checked::after{content:'✓';color:var(--ads-primary-contrast);font-size:12px}
+.animax-imgslot{position:relative;overflow:hidden;border-radius:var(--ads-radius);background:var(--ads-surface-2);color:var(--ads-text);display:grid;place-items:center;min-height:140px;border:1px solid rgba(255,255,255,.1)}
+.animax-imgslot img{width:100%;height:100%;object-fit:cover;display:block}
+.animax-imgslot .overlay{position:absolute;inset:0;display:flex;align-items:end;justify-content:stretch;background:linear-gradient(transparent,rgba(0,0,0,.45));padding:10px;gap:6px}
+.animax-input-mask{background:var(--ads-surface-2);color:var(--ads-text);border:1px solid rgba(255,255,255,.08);border-radius:var(--ads-radius);padding:10px 12px;outline:none}
+.animax-input-mask:focus{box-shadow:var(--ads-ring);border-color:var(--ads-accent)}
